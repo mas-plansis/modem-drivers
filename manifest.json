@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "fibocom/l850-gl",
+  "version": "1.0.0-rc.6",
+  "voice_protocol": 1,
+  "tag": "fibocom-l850-gl-v1.0.0-rc.6",
+  "artifacts": [
+    {
+      "architecture": "arm64",
+      "file": "modemd-l850-gl-linux-arm64",
+      "sha256": "5f835c4c877f7d40cd7687b7ebc8a92f6024e5c64b0723fcf9d3dca24cda568a"
+    },
+    {
+      "architecture": "mipsel",
+      "file": "modemd-l850-gl-linux-mipsel",
+      "sha256": "90826e5a2d0bdb5f5ee8d0677613bf63c95021b0e7c9123b9272e4af1ef7747e"
+    }
+  ]
+}
